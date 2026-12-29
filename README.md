@@ -4,14 +4,14 @@
 
 # Optimum Intel
 
-🤗 [Optimum Intel](https://huggingface.co/docs/optimum-intel/en/index) is the interface between the 🤗 Transformers, Diffusers, Sentence Transformers and timm libraries and the different tools and libraries provided by [OpenVINO](https://docs.openvino.ai) to accelerate end-to-end pipelines on Intel architectures.
+ [Optimum Intel](https://huggingface.co/docs/optimum-intel/en/index) is the interface between the Transformers, Diffusers, Sentence Transformers and timm libraries and the different tools and libraries provided by [OpenVINO](https://docs.openvino.ai) to accelerate end-to-end pipelines on Intel architectures.
 
 [OpenVINO](https://docs.openvino.ai) is an open-source toolkit that enables high performance inference capabilities for Intel CPUs, GPUs, and special DL inference accelerators ([see](https://docs.openvino.ai/2024/about-openvino/compatibility-and-support/supported-devices.html) the full list of supported devices). It is supplied with a set of tools to optimize your models with compression techniques such as quantization, pruning and knowledge distillation. Optimum Intel provides a simple interface to optimize your model, convert it to the OpenVINO Intermediate Representation (IR) format and run inference using OpenVINO Runtime.
 
 
 ## Installation
 
-To install the latest release of 🤗 Optimum Intel with the corresponding required dependencies, you can use `pip` as follows:
+To install the latest release of Optimum Intel with the corresponding required dependencies, you can use `pip` as follows:
 
 ```bash
 pip install -U optimum-intel
@@ -78,7 +78,7 @@ You can find more information in the [documentation](https://huggingface.co/docs
 
 ## Running the examples
 
-Check out the [`notebooks`](https://github.com/huggingface/optimum-intel/tree/main/notebooks) directory to see how 🤗 Optimum Intel can be used to optimize models and accelerate inference.
+Check out the [`notebooks`](https://github.com/huggingface/optimum-intel/tree/main/notebooks) directory to see how Optimum Intel can be used to optimize models and accelerate inference.
 
 Do not forget to install requirements for every example:
 
